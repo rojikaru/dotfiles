@@ -93,6 +93,15 @@ return {
       vim.g.molten_auto_open_output = false
       vim.g.molten_virt_text_output = true
       vim.g.molten_wrap_output = true
+      -- Molten starts the kernel in nvim's start folder; move it to the
+      -- notebook's folder so relative paths work like in `quarto render`.
+      vim.api.nvim_create_autocmd("User", {
+        pattern = "MoltenInitPost",
+        callback = function()
+          local dir = vim.json.encode(vim.fn.expand("%:p:h"))
+          vim.cmd("MoltenEvaluateArgument import os; os.chdir(" .. dir .. ")")
+        end,
+      })
     end,
   },
   { "3rd/image.nvim", opts = {} },
