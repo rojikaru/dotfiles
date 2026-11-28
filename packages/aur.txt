@@ -31,7 +31,6 @@ ufw-docker
 visual-studio-code-bin
 wallset
 wallust
-waybar-git
 wayfreeze-git
 wrkflw-bin
 zen-browser-bin

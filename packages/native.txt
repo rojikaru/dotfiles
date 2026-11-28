@@ -61,7 +61,6 @@ intel-media-driver
 intel-ucode
 inxi
 iwd
-jre-openjdk
 kdeconnect
 kernel-modules-hook
 keyd
@@ -168,6 +167,7 @@ uv
 uwsm
 virt-manager
 vulkan-intel
+waybar
 wev
 whois
 wine
@@ -183,7 +183,6 @@ yazi
 yq
 zathura
 zathura-pdf-mupdf
-zed
 zip
 zoxide
 zsh
