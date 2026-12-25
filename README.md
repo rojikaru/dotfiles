@@ -32,6 +32,8 @@ I believe you know the places, but skwd-wall has wallhaven and Steam Workshop
 
 - [deeadly137/wallpapers](https://github.com/deeadly137/wallpapers)
 - [0xnotkyo/walls](https://github.com/0xnotkyo/walls)
+- [PikaOS wallpapers](https://github.com/PikaOS-Linux/pkg-pika-wallpapers)
+- [Rosé Pine wallpapers](https://github.com/rose-pine/wallpapers)
 
 ## Other dots worth a shot
 
