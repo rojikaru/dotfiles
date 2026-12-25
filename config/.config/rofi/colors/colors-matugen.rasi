@@ -1,25 +1,25 @@
 * {
 
 
-    background: #1c100fff;
-    background-75: #1c100fbf;
-    background-50: #1c100f80;
-    background-25: #1c100f40;
-    background-10: #1c100f1a;
+    background: #111410ff;
+    background-75: #111410bf;
+    background-50: #11141080;
+    background-25: #11141040;
+    background-10: #1114101a;
 
 
-    blue: #b9c5f2ff;
-    blue-75: #b9c5f2bf;
-    blue-50: #b9c5f280;
-    blue-25: #b9c5f240;
-    blue-10: #b9c5f21a;
+    blue: #a5cbebff;
+    blue-75: #a5cbebbf;
+    blue-50: #a5cbeb80;
+    blue-25: #a5cbeb40;
+    blue-10: #a5cbeb1a;
 
 
-    blue-container: #4a567dff;
-    blue-container-75: #4a567dbf;
-    blue-container-50: #4a567d80;
-    blue-container-25: #4a567d40;
-    blue-container-10: #4a567d1a;
+    blue-container: #355b77ff;
+    blue-container-75: #355b77bf;
+    blue-container-50: #355b7780;
+    blue-container-25: #355b7740;
+    blue-container-10: #355b771a;
 
 
     blue-source: #3f597bff;
@@ -50,46 +50,46 @@
     error-container-10: #93000a1a;
 
 
-    inverse-on-surface: #3b2d2bff;
-    inverse-on-surface-75: #3b2d2bbf;
-    inverse-on-surface-50: #3b2d2b80;
-    inverse-on-surface-25: #3b2d2b40;
-    inverse-on-surface-10: #3b2d2b1a;
+    inverse-on-surface: #2e312cff;
+    inverse-on-surface-75: #2e312cbf;
+    inverse-on-surface-50: #2e312c80;
+    inverse-on-surface-25: #2e312c40;
+    inverse-on-surface-10: #2e312c1a;
 
 
-    inverse-primary: #ad312cff;
-    inverse-primary-75: #ad312cbf;
-    inverse-primary-50: #ad312c80;
-    inverse-primary-25: #ad312c40;
-    inverse-primary-10: #ad312c1a;
+    inverse-primary: #3c6935ff;
+    inverse-primary-75: #3c6935bf;
+    inverse-primary-50: #3c693580;
+    inverse-primary-25: #3c693540;
+    inverse-primary-10: #3c69351a;
 
 
-    inverse-surface: #f5dddaff;
-    inverse-surface-75: #f5dddabf;
-    inverse-surface-50: #f5ddda80;
-    inverse-surface-25: #f5ddda40;
-    inverse-surface-10: #f5ddda1a;
+    inverse-surface: #e2e3dcff;
+    inverse-surface-75: #e2e3dcbf;
+    inverse-surface-50: #e2e3dc80;
+    inverse-surface-25: #e2e3dc40;
+    inverse-surface-10: #e2e3dc1a;
 
 
-    on-background: #f5dddaff;
-    on-background-75: #f5dddabf;
-    on-background-50: #f5ddda80;
-    on-background-25: #f5ddda40;
-    on-background-10: #f5ddda1a;
+    on-background: #e2e3dcff;
+    on-background-75: #e2e3dcbf;
+    on-background-50: #e2e3dc80;
+    on-background-25: #e2e3dc40;
+    on-background-10: #e2e3dc1a;
 
 
-    on-blue: #222f53ff;
-    on-blue-75: #222f53bf;
-    on-blue-50: #222f5380;
-    on-blue-25: #222f5340;
-    on-blue-10: #222f531a;
+    on-blue: #04344eff;
+    on-blue-75: #04344ebf;
+    on-blue-50: #04344e80;
+    on-blue-25: #04344e40;
+    on-blue-10: #04344e1a;
 
 
-    on-blue-container: #fffcffff;
-    on-blue-container-75: #fffcffbf;
-    on-blue-container-50: #fffcff80;
-    on-blue-container-25: #fffcff40;
-    on-blue-container-10: #fffcff1a;
+    on-blue-container: #fdfcffff;
+    on-blue-container-75: #fdfcffbf;
+    on-blue-container-50: #fdfcff80;
+    on-blue-container-25: #fdfcff40;
+    on-blue-container-10: #fdfcff1a;
 
 
     on-error: #690005ff;
@@ -106,39 +106,39 @@
     on-error-container-10: #ffdad61a;
 
 
-    on-primary: #690007ff;
-    on-primary-75: #690007bf;
-    on-primary-50: #69000780;
-    on-primary-25: #69000740;
-    on-primary-10: #6900071a;
+    on-primary: #0c390aff;
+    on-primary-75: #0c390abf;
+    on-primary-50: #0c390a80;
+    on-primary-25: #0c390a40;
+    on-primary-10: #0c390a1a;
 
 
-    on-primary-container: #ffffffff;
-    on-primary-container-75: #ffffffbf;
-    on-primary-container-50: #ffffff80;
-    on-primary-container-25: #ffffff40;
-    on-primary-container-10: #ffffff1a;
+    on-primary-container: #002b02ff;
+    on-primary-container-75: #002b02bf;
+    on-primary-container-50: #002b0280;
+    on-primary-container-25: #002b0240;
+    on-primary-container-10: #002b021a;
 
 
-    on-primary-fixed: #410002ff;
-    on-primary-fixed-75: #410002bf;
-    on-primary-fixed-50: #41000280;
-    on-primary-fixed-25: #41000240;
-    on-primary-fixed-10: #4100021a;
+    on-primary-fixed: #002201ff;
+    on-primary-fixed-75: #002201bf;
+    on-primary-fixed-50: #00220180;
+    on-primary-fixed-25: #00220140;
+    on-primary-fixed-10: #0022011a;
 
 
-    on-primary-fixed-variant: #8c1717ff;
-    on-primary-fixed-variant-75: #8c1717bf;
-    on-primary-fixed-variant-50: #8c171780;
-    on-primary-fixed-variant-25: #8c171740;
-    on-primary-fixed-variant-10: #8c17171a;
+    on-primary-fixed-variant: #24501fff;
+    on-primary-fixed-variant-75: #24501fbf;
+    on-primary-fixed-variant-50: #24501f80;
+    on-primary-fixed-variant-25: #24501f40;
+    on-primary-fixed-variant-10: #24501f1a;
 
 
-    on-red: #5f1516ff;
-    on-red-75: #5f1516bf;
-    on-red-50: #5f151680;
-    on-red-25: #5f151640;
-    on-red-10: #5f15161a;
+    on-red: #5d1802ff;
+    on-red-75: #5d1802bf;
+    on-red-50: #5d180280;
+    on-red-25: #5d180240;
+    on-red-10: #5d18021a;
 
 
     on-red-container: #ffffffff;
@@ -148,39 +148,39 @@
     on-red-container-10: #ffffff1a;
 
 
-    on-secondary: #561e1aff;
-    on-secondary-75: #561e1abf;
-    on-secondary-50: #561e1a80;
-    on-secondary-25: #561e1a40;
-    on-secondary-10: #561e1a1a;
+    on-secondary: #23351fff;
+    on-secondary-75: #23351fbf;
+    on-secondary-50: #23351f80;
+    on-secondary-25: #23351f40;
+    on-secondary-10: #23351f1a;
 
 
-    on-secondary-container: #ffd7d2ff;
-    on-secondary-container-75: #ffd7d2bf;
-    on-secondary-container-50: #ffd7d280;
-    on-secondary-container-25: #ffd7d240;
-    on-secondary-container-10: #ffd7d21a;
+    on-secondary-container: #d1e6c7ff;
+    on-secondary-container-75: #d1e6c7bf;
+    on-secondary-container-50: #d1e6c780;
+    on-secondary-container-25: #d1e6c740;
+    on-secondary-container-10: #d1e6c71a;
 
 
-    on-secondary-fixed: #3a0908ff;
-    on-secondary-fixed-75: #3a0908bf;
-    on-secondary-fixed-50: #3a090880;
-    on-secondary-fixed-25: #3a090840;
-    on-secondary-fixed-10: #3a09081a;
+    on-secondary-fixed: #0f1f0cff;
+    on-secondary-fixed-75: #0f1f0cbf;
+    on-secondary-fixed-50: #0f1f0c80;
+    on-secondary-fixed-25: #0f1f0c40;
+    on-secondary-fixed-10: #0f1f0c1a;
 
 
-    on-secondary-fixed-variant: #72342fff;
-    on-secondary-fixed-variant-75: #72342fbf;
-    on-secondary-fixed-variant-50: #72342f80;
-    on-secondary-fixed-variant-25: #72342f40;
-    on-secondary-fixed-variant-10: #72342f1a;
+    on-secondary-fixed-variant: #394c34ff;
+    on-secondary-fixed-variant-75: #394c34bf;
+    on-secondary-fixed-variant-50: #394c3480;
+    on-secondary-fixed-variant-25: #394c3440;
+    on-secondary-fixed-variant-10: #394c341a;
 
 
-    on-success: #203600ff;
-    on-success-75: #203600bf;
-    on-success-50: #20360080;
-    on-success-25: #20360040;
-    on-success-10: #2036001a;
+    on-success: #003906ff;
+    on-success-75: #003906bf;
+    on-success-50: #00390680;
+    on-success-25: #00390640;
+    on-success-10: #0039061a;
 
 
     on-success-container: #000000ff;
@@ -190,116 +190,116 @@
     on-success-container-10: #0000001a;
 
 
-    on-surface: #f5dddaff;
-    on-surface-75: #f5dddabf;
-    on-surface-50: #f5ddda80;
-    on-surface-25: #f5ddda40;
-    on-surface-10: #f5ddda1a;
+    on-surface: #e2e3dcff;
+    on-surface-75: #e2e3dcbf;
+    on-surface-50: #e2e3dc80;
+    on-surface-25: #e2e3dc40;
+    on-surface-10: #e2e3dc1a;
 
 
-    on-surface-variant: #e0bfbbff;
-    on-surface-variant-75: #e0bfbbbf;
-    on-surface-variant-50: #e0bfbb80;
-    on-surface-variant-25: #e0bfbb40;
-    on-surface-variant-10: #e0bfbb1a;
+    on-surface-variant: #c2c9bbff;
+    on-surface-variant-75: #c2c9bbbf;
+    on-surface-variant-50: #c2c9bb80;
+    on-surface-variant-25: #c2c9bb40;
+    on-surface-variant-10: #c2c9bb1a;
 
 
-    on-tertiary: #003543ff;
-    on-tertiary-75: #003543bf;
-    on-tertiary-50: #00354380;
-    on-tertiary-25: #00354340;
-    on-tertiary-10: #0035431a;
+    on-tertiary: #541b38ff;
+    on-tertiary-75: #541b38bf;
+    on-tertiary-50: #541b3880;
+    on-tertiary-25: #541b3840;
+    on-tertiary-10: #541b381a;
 
 
-    on-tertiary-container: #ffffffff;
-    on-tertiary-container-75: #ffffffbf;
-    on-tertiary-container-50: #ffffff80;
-    on-tertiary-container-25: #ffffff40;
-    on-tertiary-container-10: #ffffff1a;
+    on-tertiary-container: #440e2bff;
+    on-tertiary-container-75: #440e2bbf;
+    on-tertiary-container-50: #440e2b80;
+    on-tertiary-container-25: #440e2b40;
+    on-tertiary-container-10: #440e2b1a;
 
 
-    on-tertiary-fixed: #001f28ff;
-    on-tertiary-fixed-75: #001f28bf;
-    on-tertiary-fixed-50: #001f2880;
-    on-tertiary-fixed-25: #001f2840;
-    on-tertiary-fixed-10: #001f281a;
+    on-tertiary-fixed: #3a0522ff;
+    on-tertiary-fixed-75: #3a0522bf;
+    on-tertiary-fixed-50: #3a052280;
+    on-tertiary-fixed-25: #3a052240;
+    on-tertiary-fixed-10: #3a05221a;
 
 
-    on-tertiary-fixed-variant: #004e60ff;
-    on-tertiary-fixed-variant-75: #004e60bf;
-    on-tertiary-fixed-variant-50: #004e6080;
-    on-tertiary-fixed-variant-25: #004e6040;
-    on-tertiary-fixed-variant-10: #004e601a;
+    on-tertiary-fixed-variant: #70324fff;
+    on-tertiary-fixed-variant-75: #70324fbf;
+    on-tertiary-fixed-variant-50: #70324f80;
+    on-tertiary-fixed-variant-25: #70324f40;
+    on-tertiary-fixed-variant-10: #70324f1a;
 
 
-    on-yellow: #3c2f00ff;
-    on-yellow-75: #3c2f00bf;
-    on-yellow-50: #3c2f0080;
-    on-yellow-25: #3c2f0040;
-    on-yellow-10: #3c2f001a;
+    on-yellow: #293500ff;
+    on-yellow-75: #293500bf;
+    on-yellow-50: #29350080;
+    on-yellow-25: #29350040;
+    on-yellow-10: #2935001a;
 
 
-    on-yellow-container: #342800ff;
-    on-yellow-container-75: #342800bf;
-    on-yellow-container-50: #34280080;
-    on-yellow-container-25: #34280040;
-    on-yellow-container-10: #3428001a;
+    on-yellow-container: #232e00ff;
+    on-yellow-container-75: #232e00bf;
+    on-yellow-container-50: #232e0080;
+    on-yellow-container-25: #232e0040;
+    on-yellow-container-10: #232e001a;
 
 
-    outline: #a78a87ff;
-    outline-75: #a78a87bf;
-    outline-50: #a78a8780;
-    outline-25: #a78a8740;
-    outline-10: #a78a871a;
+    outline: #8c9387ff;
+    outline-75: #8c9387bf;
+    outline-50: #8c938780;
+    outline-25: #8c938740;
+    outline-10: #8c93871a;
 
 
-    outline-variant: #59413fff;
-    outline-variant-75: #59413fbf;
-    outline-variant-50: #59413f80;
-    outline-variant-25: #59413f40;
-    outline-variant-10: #59413f1a;
+    outline-variant: #42493fff;
+    outline-variant-75: #42493fbf;
+    outline-variant-50: #42493f80;
+    outline-variant-25: #42493f40;
+    outline-variant-10: #42493f1a;
 
 
-    primary: #ffb4acff;
-    primary-75: #ffb4acbf;
-    primary-50: #ffb4ac80;
-    primary-25: #ffb4ac40;
-    primary-10: #ffb4ac1a;
+    primary: #a5d797ff;
+    primary-75: #a5d797bf;
+    primary-50: #a5d79780;
+    primary-25: #a5d79740;
+    primary-10: #a5d7971a;
 
 
-    primary-container: #a72c28ff;
-    primary-container-75: #a72c28bf;
-    primary-container-50: #a72c2880;
-    primary-container-25: #a72c2840;
-    primary-container-10: #a72c281a;
+    primary-container: #8abb7eff;
+    primary-container-75: #8abb7ebf;
+    primary-container-50: #8abb7e80;
+    primary-container-25: #8abb7e40;
+    primary-container-10: #8abb7e1a;
 
 
-    primary-fixed: #ffdad6ff;
-    primary-fixed-75: #ffdad6bf;
-    primary-fixed-50: #ffdad680;
-    primary-fixed-25: #ffdad640;
-    primary-fixed-10: #ffdad61a;
+    primary-fixed: #bdf0aeff;
+    primary-fixed-75: #bdf0aebf;
+    primary-fixed-50: #bdf0ae80;
+    primary-fixed-25: #bdf0ae40;
+    primary-fixed-10: #bdf0ae1a;
 
 
-    primary-fixed-dim: #ffb4acff;
-    primary-fixed-dim-75: #ffb4acbf;
-    primary-fixed-dim-50: #ffb4ac80;
-    primary-fixed-dim-25: #ffb4ac40;
-    primary-fixed-dim-10: #ffb4ac1a;
+    primary-fixed-dim: #a1d494ff;
+    primary-fixed-dim-75: #a1d494bf;
+    primary-fixed-dim-50: #a1d49480;
+    primary-fixed-dim-25: #a1d49440;
+    primary-fixed-dim-10: #a1d4941a;
 
 
-    red: #ffb3aeff;
-    red-75: #ffb3aebf;
-    red-50: #ffb3ae80;
-    red-25: #ffb3ae40;
-    red-10: #ffb3ae1a;
+    red: #ffb59fff;
+    red-75: #ffb59fbf;
+    red-50: #ffb59f80;
+    red-25: #ffb59f40;
+    red-10: #ffb59f1a;
 
 
-    red-container: #9a413eff;
-    red-container-75: #9a413ebf;
-    red-container-50: #9a413e80;
-    red-container-25: #9a413e40;
-    red-container-10: #9a413e1a;
+    red-container: #994429ff;
+    red-container-75: #994429bf;
+    red-container-50: #99442980;
+    red-container-25: #99442940;
+    red-container-10: #9944291a;
 
 
     red-source: #9a4141ff;
@@ -323,32 +323,32 @@
     scrim-10: #0000001a;
 
 
-    secondary: #ffb4acff;
-    secondary-75: #ffb4acbf;
-    secondary-50: #ffb4ac80;
-    secondary-25: #ffb4ac40;
-    secondary-10: #ffb4ac1a;
+    secondary: #b8cdaeff;
+    secondary-75: #b8cdaebf;
+    secondary-50: #b8cdae80;
+    secondary-25: #b8cdae40;
+    secondary-10: #b8cdae1a;
 
 
-    secondary-container: #72342fff;
-    secondary-container-75: #72342fbf;
-    secondary-container-50: #72342f80;
-    secondary-container-25: #72342f40;
-    secondary-container-10: #72342f1a;
+    secondary-container: #394c34ff;
+    secondary-container-75: #394c34bf;
+    secondary-container-50: #394c3480;
+    secondary-container-25: #394c3440;
+    secondary-container-10: #394c341a;
 
 
-    secondary-fixed: #ffdad6ff;
-    secondary-fixed-75: #ffdad6bf;
-    secondary-fixed-50: #ffdad680;
-    secondary-fixed-25: #ffdad640;
-    secondary-fixed-10: #ffdad61a;
+    secondary-fixed: #d3e9c9ff;
+    secondary-fixed-75: #d3e9c9bf;
+    secondary-fixed-50: #d3e9c980;
+    secondary-fixed-25: #d3e9c940;
+    secondary-fixed-10: #d3e9c91a;
 
 
-    secondary-fixed-dim: #ffb4acff;
-    secondary-fixed-dim-75: #ffb4acbf;
-    secondary-fixed-dim-50: #ffb4ac80;
-    secondary-fixed-dim-25: #ffb4ac40;
-    secondary-fixed-dim-10: #ffb4ac1a;
+    secondary-fixed-dim: #b8cdaeff;
+    secondary-fixed-dim-75: #b8cdaebf;
+    secondary-fixed-dim-50: #b8cdae80;
+    secondary-fixed-dim-25: #b8cdae40;
+    secondary-fixed-dim-10: #b8cdae1a;
 
 
     shadow: #000000ff;
@@ -358,25 +358,25 @@
     shadow-10: #0000001a;
 
 
-    source-color: #a72c28ff;
-    source-color-75: #a72c28bf;
-    source-color-50: #a72c2880;
-    source-color-25: #a72c2840;
-    source-color-10: #a72c281a;
+    source-color: #8abb7eff;
+    source-color-75: #8abb7ebf;
+    source-color-50: #8abb7e80;
+    source-color-25: #8abb7e40;
+    source-color-10: #8abb7e1a;
 
 
-    success: #a5d564ff;
-    success-75: #a5d564bf;
-    success-50: #a5d56480;
-    success-25: #a5d56440;
-    success-10: #a5d5641a;
+    success: #87da7eff;
+    success-75: #87da7ebf;
+    success-50: #87da7e80;
+    success-25: #87da7e40;
+    success-10: #87da7e1a;
 
 
-    success-container: #729e33ff;
-    success-container-75: #729e33bf;
-    success-container-50: #729e3380;
-    success-container-25: #729e3340;
-    success-container-10: #729e331a;
+    success-container: #52a24dff;
+    success-container-75: #52a24dbf;
+    success-container-50: #52a24d80;
+    success-container-25: #52a24d40;
+    success-container-10: #52a24d1a;
 
 
     success-source: #358738ff;
@@ -393,116 +393,116 @@
     success-value-10: #3587381a;
 
 
-    surface: #1c100fff;
-    surface-75: #1c100fbf;
-    surface-50: #1c100f80;
-    surface-25: #1c100f40;
-    surface-10: #1c100f1a;
+    surface: #111410ff;
+    surface-75: #111410bf;
+    surface-50: #11141080;
+    surface-25: #11141040;
+    surface-10: #1114101a;
 
 
-    surface-bright: #453634ff;
-    surface-bright-75: #453634bf;
-    surface-bright-50: #45363480;
-    surface-bright-25: #45363440;
-    surface-bright-10: #4536341a;
+    surface-bright: #373a35ff;
+    surface-bright-75: #373a35bf;
+    surface-bright-50: #373a3580;
+    surface-bright-25: #373a3540;
+    surface-bright-10: #373a351a;
 
 
-    surface-container: #291c1bff;
-    surface-container-75: #291c1bbf;
-    surface-container-50: #291c1b80;
-    surface-container-25: #291c1b40;
-    surface-container-10: #291c1b1a;
+    surface-container: #1e201cff;
+    surface-container-75: #1e201cbf;
+    surface-container-50: #1e201c80;
+    surface-container-25: #1e201c40;
+    surface-container-10: #1e201c1a;
 
 
-    surface-container-high: #352725ff;
-    surface-container-high-75: #352725bf;
-    surface-container-high-50: #35272580;
-    surface-container-high-25: #35272540;
-    surface-container-high-10: #3527251a;
+    surface-container-high: #282b26ff;
+    surface-container-high-75: #282b26bf;
+    surface-container-high-50: #282b2680;
+    surface-container-high-25: #282b2640;
+    surface-container-high-10: #282b261a;
 
 
-    surface-container-highest: #403130ff;
-    surface-container-highest-75: #403130bf;
-    surface-container-highest-50: #40313080;
-    surface-container-highest-25: #40313040;
-    surface-container-highest-10: #4031301a;
+    surface-container-highest: #333631ff;
+    surface-container-highest-75: #333631bf;
+    surface-container-highest-50: #33363180;
+    surface-container-highest-25: #33363140;
+    surface-container-highest-10: #3336311a;
 
 
-    surface-container-low: #251817ff;
-    surface-container-low-75: #251817bf;
-    surface-container-low-50: #25181780;
-    surface-container-low-25: #25181740;
-    surface-container-low-10: #2518171a;
+    surface-container-low: #1a1c18ff;
+    surface-container-low-75: #1a1c18bf;
+    surface-container-low-50: #1a1c1880;
+    surface-container-low-25: #1a1c1840;
+    surface-container-low-10: #1a1c181a;
 
 
-    surface-container-lowest: #170b0aff;
-    surface-container-lowest-75: #170b0abf;
-    surface-container-lowest-50: #170b0a80;
-    surface-container-lowest-25: #170b0a40;
-    surface-container-lowest-10: #170b0a1a;
+    surface-container-lowest: #0c0f0bff;
+    surface-container-lowest-75: #0c0f0bbf;
+    surface-container-lowest-50: #0c0f0b80;
+    surface-container-lowest-25: #0c0f0b40;
+    surface-container-lowest-10: #0c0f0b1a;
 
 
-    surface-dim: #1c100fff;
-    surface-dim-75: #1c100fbf;
-    surface-dim-50: #1c100f80;
-    surface-dim-25: #1c100f40;
-    surface-dim-10: #1c100f1a;
+    surface-dim: #111410ff;
+    surface-dim-75: #111410bf;
+    surface-dim-50: #11141080;
+    surface-dim-25: #11141040;
+    surface-dim-10: #1114101a;
 
 
-    surface-tint: #ffb4acff;
-    surface-tint-75: #ffb4acbf;
-    surface-tint-50: #ffb4ac80;
-    surface-tint-25: #ffb4ac40;
-    surface-tint-10: #ffb4ac1a;
+    surface-tint: #a1d494ff;
+    surface-tint-75: #a1d494bf;
+    surface-tint-50: #a1d49480;
+    surface-tint-25: #a1d49440;
+    surface-tint-10: #a1d4941a;
 
 
-    surface-variant: #59413fff;
-    surface-variant-75: #59413fbf;
-    surface-variant-50: #59413f80;
-    surface-variant-25: #59413f40;
-    surface-variant-10: #59413f1a;
+    surface-variant: #42493fff;
+    surface-variant-75: #42493fbf;
+    surface-variant-50: #42493f80;
+    surface-variant-25: #42493f40;
+    surface-variant-10: #42493f1a;
 
 
-    tertiary: #89d1eaff;
-    tertiary-75: #89d1eabf;
-    tertiary-50: #89d1ea80;
-    tertiary-25: #89d1ea40;
-    tertiary-10: #89d1ea1a;
+    tertiary: #ffb5d2ff;
+    tertiary-75: #ffb5d2bf;
+    tertiary-50: #ffb5d280;
+    tertiary-25: #ffb5d240;
+    tertiary-10: #ffb5d21a;
 
 
-    tertiary-container: #006278ff;
-    tertiary-container-75: #006278bf;
-    tertiary-container-50: #00627880;
-    tertiary-container-25: #00627840;
-    tertiary-container-10: #0062781a;
+    tertiary-container: #e797b8ff;
+    tertiary-container-75: #e797b8bf;
+    tertiary-container-50: #e797b880;
+    tertiary-container-25: #e797b840;
+    tertiary-container-10: #e797b81a;
 
 
-    tertiary-fixed: #b5ebffff;
-    tertiary-fixed-75: #b5ebffbf;
-    tertiary-fixed-50: #b5ebff80;
-    tertiary-fixed-25: #b5ebff40;
-    tertiary-fixed-10: #b5ebff1a;
+    tertiary-fixed: #ffd8e5ff;
+    tertiary-fixed-75: #ffd8e5bf;
+    tertiary-fixed-50: #ffd8e580;
+    tertiary-fixed-25: #ffd8e540;
+    tertiary-fixed-10: #ffd8e51a;
 
 
-    tertiary-fixed-dim: #89d1eaff;
-    tertiary-fixed-dim-75: #89d1eabf;
-    tertiary-fixed-dim-50: #89d1ea80;
-    tertiary-fixed-dim-25: #89d1ea40;
-    tertiary-fixed-dim-10: #89d1ea1a;
+    tertiary-fixed-dim: #ffb0d0ff;
+    tertiary-fixed-dim-75: #ffb0d0bf;
+    tertiary-fixed-dim-50: #ffb0d080;
+    tertiary-fixed-dim-25: #ffb0d040;
+    tertiary-fixed-dim-10: #ffb0d01a;
 
 
-    yellow: #f8cd2eff;
-    yellow-75: #f8cd2ebf;
-    yellow-50: #f8cd2e80;
-    yellow-25: #f8cd2e40;
-    yellow-10: #f8cd2e1a;
+    yellow: #bdde55ff;
+    yellow-75: #bdde55bf;
+    yellow-50: #bdde5580;
+    yellow-25: #bdde5540;
+    yellow-10: #bdde551a;
 
 
-    yellow-container: #dab100ff;
-    yellow-container-75: #dab100bf;
-    yellow-container-50: #dab10080;
-    yellow-container-25: #dab10040;
-    yellow-container-10: #dab1001a;
+    yellow-container: #a2c23cff;
+    yellow-container-75: #a2c23cbf;
+    yellow-container-50: #a2c23c80;
+    yellow-container-25: #a2c23c40;
+    yellow-container-10: #a2c23c1a;
 
 
     yellow-source: #c0ba17ff;
@@ -520,10 +520,10 @@
 
 }
 * {
-    background:     #291c1b;
-    background-alt: #1c100f;
-    foreground:     #f5ddda;
-    /*****-----  selected:       #ffb4ac; -----*****/
-    active:         #ffb4ac;
+    background:     #1e201c;
+    background-alt: #111410;
+    foreground:     #e2e3dc;
+    /*****-----  selected:       #a5d797; -----*****/
+    active:         #b8cdae;
     urgent:         #ffb4ab;
 }

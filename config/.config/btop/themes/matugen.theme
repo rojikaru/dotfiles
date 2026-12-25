@@ -13,25 +13,25 @@
 theme[main_bg]=""
 
 # Main text color
-theme[main_fg]="#f5ddda"
+theme[main_fg]="#e2e3dc"
 
 # Title color for boxes
-theme[title]="#ffb4ac"
+theme[title]="#a5d797"
 
 # Highlight color for keyboard shortcuts
-theme[hi_fg]="#89d1ea"
+theme[hi_fg]="#ffb5d2"
 
 # Background color of selected item in processes box
-theme[selected_bg]="#ffb4ac"
+theme[selected_bg]="#a5d797"
 
 # Foreground color of selected item in processes box
-theme[selected_fg]="#690007"
+theme[selected_fg]="#0c390a"
 
 # Color of inactive/disabled text
-theme[inactive_fg]="#e0bfbb"
+theme[inactive_fg]="#c2c9bb"
 
 # Misc colors for processes box including mini cpu graphs, details memory graph and details status text
-theme[proc_misc]="#ffb4ac"
+theme[proc_misc]="#a5d797"
 
 # Cpu box outline color
 theme[cpu_box]="#ffb4ab"
@@ -43,10 +43,10 @@ theme[mem_box]="#ff891b"
 theme[net_box]="#5e78dd"
 
 # Processes box outline color
-theme[proc_box]="#a78a87"
+theme[proc_box]="#8c9387"
 
 # Box divider line and small boxes line color
-theme[div_line]="#59413f"
+theme[div_line]="#42493f"
 
 # Temperature graph colors
 theme[temp_start]="#5edd73"
@@ -59,19 +59,19 @@ theme[cpu_mid]="#d4d400"
 theme[cpu_end]="#ff0040"
 
 # Mem/Disk free meter
-theme[free_start]="#ffb4ac"
-theme[free_mid]="#ffb4ac"
-theme[free_end]="#72342f"
+theme[free_start]="#b8cdae"
+theme[free_mid]="#b8cdae"
+theme[free_end]="#394c34"
 
 # Mem/Disk cached meter
-theme[cached_start]="#89d1ea"
+theme[cached_start]="#ffb5d2"
 theme[cached_mid]=""
-theme[cached_end]="#006278"
+theme[cached_end]="#e797b8"
 
 # Mem/Disk available meter
-theme[available_start]="#ffb4ac"
+theme[available_start]="#a5d797"
 theme[available_mid]=""
-theme[available_end]="#a72c28"
+theme[available_end]="#8abb7e"
 
 # Mem/Disk used meter
 theme[used_start]="#ff0040"
@@ -79,9 +79,9 @@ theme[used_mid]="#ff2060"
 theme[used_end]="#ff4080"
 
 # Download graph colors
-theme[download_start]="#ffb4ac"
-theme[download_mid]="#ffb4ac"
-theme[download_end]="#89d1ea"
+theme[download_start]="#b8cdae"
+theme[download_mid]="#a5d797"
+theme[download_end]="#ffb5d2"
 
 # Upload graph colors
 theme[upload_start]="#4f88df"

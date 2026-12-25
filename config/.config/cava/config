@@ -9,14 +9,14 @@ bar_spacing = 0
 background = default
 gradient = 1
 gradient_count = 8
-gradient_color_1 = '#5D4649'
-gradient_color_2 = '#B25D59'
-gradient_color_3 = '#72849E'
-gradient_color_4 = '#778577'
-gradient_color_5 = '#CEA359'
-gradient_color_6 = '#A4C4C7'
-gradient_color_7 = '#C9D9DB'
-gradient_color_8 = '#8D9899'
+gradient_color_1 = '#3F5D5F'
+gradient_color_2 = '#497169'
+gradient_color_3 = '#618B74'
+gradient_color_4 = '#519970'
+gradient_color_5 = '#7AB186'
+gradient_color_6 = '#A8CF8B'
+gradient_color_7 = '#CBDFBD'
+gradient_color_8 = '#8E9C84'
 
 [output]
 method = noncurses
