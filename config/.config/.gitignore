@@ -81,3 +81,6 @@ generated/
 !MangoHud/**
 
 !cliamp/config.toml
+
+!mango/
+!mango/**
