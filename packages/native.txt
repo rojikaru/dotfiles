@@ -80,6 +80,7 @@ ly
 man-db
 man-pages
 mangohud
+mangowm
 matugen
 mesa
 meson

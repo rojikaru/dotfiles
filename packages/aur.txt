@@ -9,6 +9,7 @@ jetbrains-toolbox
 limine-mkinitcpio-hook
 limine-snapper-sync
 localsend-bin
+mangobar-git
 minecraft-launcher
 ngrok
 parsec-bin
